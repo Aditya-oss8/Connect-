@@ -1,0 +1,6 @@
+{
+  "name": "ConnectOS",
+  "description": "ConnectOS Car Mode & Smart Device Connectivity Dashboard",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
